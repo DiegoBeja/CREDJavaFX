@@ -7,7 +7,7 @@ class demoTest {
 
     @Test
     void testUsuarioGetters() {
-        GUIFX.Usuario u = new GUIFX.Usuario("1", "1", "Diego", "CDMX", "5551234");
+        Usuario u = new Usuario("1", "1", "Diego", "CDMX", "5551234");
 
         assertEquals("1", u.getId());
         assertEquals("1", u.getPersonaId());
